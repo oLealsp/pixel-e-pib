@@ -1,0 +1,4 @@
+testes/falha.png
+*.png
+!icon.png
+node_modules/

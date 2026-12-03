@@ -1,0 +1,13 @@
+{
+  "name": "Pixel & PIB",
+  "short_name": "Pixel & PIB",
+  "description": "A vida de um economista em 8 bits.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1b1512",
+  "theme_color": "#1b1512",
+  "lang": "pt-BR",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
